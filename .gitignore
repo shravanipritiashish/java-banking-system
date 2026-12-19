@@ -1,5 +1,6 @@
-*.class
-*.jar
+target/
 .DS_Store
 .idea/
+*.iml
 .vscode/
+src/main/resources/application.properties
